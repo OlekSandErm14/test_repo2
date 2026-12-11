@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Тіні для тексту</title>
+  <style>
+    body{
+        border-radius: 100%;
+    }
+
+    p::first-letter{
+        color: red;
+        font-size: 50px;
+        font-weight: bold;
+    }
+
+    p::selection{
+        background-color: blue;
+        color: white;
+        border-radius: 0%;
+    }
+  </style>
+</head>
+<body>
+  <p>Цей абзац має легку тінь.</p>
+  <p>Цей абзац має багатошарову тінь.</p>
+</body>
+</html>

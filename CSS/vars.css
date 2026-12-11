@@ -1,0 +1,24 @@
+:root{
+    --primary: orange;
+    --secondary: purple;
+    --text: rgb(0, 0, 0);
+}
+
+h1{
+    color: var(--primary);
+    background-color: blue;
+}
+
+h2{
+    color: var(--secondary);
+}
+
+p{
+    color: var(--text);
+    background-color: rgb(255, 255, 0);
+}
+
+button{
+    background-color: #ff0000;
+    color: #ffffff;
+}

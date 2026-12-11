@@ -1,0 +1,234 @@
+:root{
+    --primaryfont: "Manrope";
+    --secondaryfont: "Unbounded";
+    --numberfont: "JetBrains Mono";
+}
+
+strong{
+    color: rgba(212, 160, 23, 1);
+}
+
+body{
+    background: 
+    radial-gradient(circle at 85% 15%, rgba(255, 179, 0, 0.45) 0%, transparent 60%),
+    rgba(23, 20, 14, 1);
+    font-family: var(--primaryfont);
+    width: auto;
+
+}
+
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 100px;
+    margin-top: -100px;
+    padding: 80px 20px;
+    align-items: center;
+}
+
+.btn-primary {
+    background-color: #e5b81c;
+    color: #000000;
+    border-radius: 50px;
+    padding: 12px 28px;
+    font-weight: bold;
+    border: none;
+    box-shadow: 0 8px 100px 4px rgba(212, 161, 23, 0.35);
+}
+
+.btn-secondary {
+    background-color: rgba(33, 28, 19, 1);
+    color: #ffffff;
+    border: 1px solid #444442;
+    border-radius: 50px;
+    padding: 12px 28px;
+}
+
+.dashboard-card {
+    background: #181816;
+    border: 1px solid rgba(74, 61, 34, 1);
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 16px;
+    max-width: 520px;
+}
+
+header{
+    padding: 28px 120px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 105px;
+}
+
+.buttons{
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.enter{
+    color: rgba(242, 193, 78, 1);
+    font-weight: 700;
+}
+
+div img+span{
+    color: rgba(242, 193, 78, 1);
+    text-transform: uppercase;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+nav{
+    display: flex;
+    align-items: center;
+    gap: 36px;
+}
+
+.logo img{
+    width: 185px;
+    height: 40px;
+}
+
+a, p{
+    text-decoration: none;
+    color: rgba(168, 159, 140, 1);
+}
+
+h1{
+    color: rgba(245, 239, 226, 1);
+    font-family: var(--secondaryfont);
+}
+
+.hero h1{
+    font-weight: 700;
+    line-height: 84px;
+    font-size: 76px;
+}
+
+.number{
+    font-family: var(--numberfont);
+    color: rgba(242, 193, 78, 1);
+}
+
+.status{
+    max-width: 14px;
+    max-height: 14px;
+}
+
+.free{
+    display: flex;
+    align-items: center;
+    justify-items: center;
+    text-align: center;
+    gap: 8px;
+    border: rgba(138, 104, 16, 1) solid 1px;
+    background-color: rgb(42, 34, 15);
+    padding: 8px 14px;
+    border-radius: 100px;
+    max-width: 211px;
+    margin-left: 120px;
+    margin-top: 96px;
+}
+
+img{
+    max-width: 520px;
+}
+
+.shabo{
+    display: flex;
+    align-items: center;
+    margin-top: 28px;
+    gap: 40px;
+}
+
+.shabo h2{
+    color: rgba(242, 193, 78, 1);
+    font-family: var(--secondaryfont);
+    font-weight: 600;
+    font-size: 26px;
+}
+
+.shabo p{
+    color: rgba(168, 159, 140, 1);
+    font-weight: 500;
+    font-size: 13px;
+    letter-spacing: 0px;
+}
+
+.greenlight{
+    display: flex;
+    background-color: rgb(25, 39, 28);
+    padding: 7px 12px;
+    border-radius: 100px;
+    align-items: center;
+    text-align: center;
+    max-width: 75px;
+    max-height: 20px;
+    gap: 8px;
+}
+
+.greenlight p{
+    color: rgba(91, 191, 122, 1);
+    font-weight: 700;
+    font-size: 11px;
+    text-transform: uppercase;
+}
+
+.when{
+    background: 
+    radial-gradient(circle at 85% 15%, rgba(213, 149, 0, 0.5) 0%, transparent 60%),
+    rgba(23, 20, 14, 1);
+    box-shadow: 0px 4px 16px 0px rgba(0, 0, 0, 0.4);
+}
+
+.task-card {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 16px;
+    padding: 16px;
+    width: 100%;
+    max-width: 570px;
+    height: 78px;
+    box-sizing: border-box;
+
+    background-color: rgba(23, 20, 14, 1);
+    border: 1px solid rgba(46, 39, 25, 1);
+    border-radius: 18px;
+}
+
+.task-card h3 {
+    color: rgba(245, 239, 226, 1);
+    font-weight: 500;
+    font-size: 15px;
+    margin-bottom: -10px;
+}
+
+.zaplight{
+    display: flex;
+    background-color: rgba(43, 34, 12, 1);
+    padding: 7px 12px;
+    border-radius: 100px;
+    align-items: center;
+    text-align: center;
+    max-width: 75px;
+    max-height: 20px;
+    gap: 8px;
+    margin-left: auto;
+}
+
+.wiflight{
+    display: flex;
+    background-color: rgba(33, 28, 19, 1);
+    padding: 7px 12px;
+    border-radius: 100px;
+    align-items: center;
+    text-align: center;
+    max-width: 95px;
+    max-height: 20px;
+    gap: 8px;
+    margin-left: auto;
+}

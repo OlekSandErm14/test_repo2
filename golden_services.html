@@ -3,12 +3,172 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bilbo+Swash+Caps&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap" rel="stylesheet">
+
     <title>Golden Services</title>
+    <style>
+
+        :root {
+            --pcolor: rgba(254, 209, 54, 1);
+            --scolor: rgba(34, 34, 34, 1);
+            --tcolor: rgba(204, 204, 204, 1);
+        }
+
+        body{
+            font-family: "Montserrat", serif;
+            margin: 0;
+        }
+
+        .logo{
+            font-family: "Bilbo Swash Caps", cursive;
+            font-weight: 400;
+            font-style: normal;
+            letter-spacing: 1.3px;
+            color: var(--pcolor);
+            size: 36px;
+        }
+
+        header{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+            box-sizing: border-box;
+            padding: 20px 10%;
+            background-color: #ffffff;
+        }
+
+        nav{
+            display: flex;
+            gap: 10px;
+            position: relative;
+            padding: 20px, 0px;
+        }
+
+        a{
+            color: var(--pcolor);
+            text-decoration: none;
+            font-size: 14px;
+            margin-left: 35px;
+        }
+
+        .desc-p{
+            color: var(--tcolor);
+            font-weight: 400;
+            font-family: "Roboto Slab";
+        }
+        
+        .servicesh1{
+            text-align: center;
+            margin-bottom: 90px;
+        }
+
+        .cards{
+            display: flex;
+            justify-content: space-between;
+            text-align: center;
+            gap: 50px;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .cards div p{
+            max-width: 310px;
+            color: rgba(119, 119, 119, 1);
+        }
+
+        form{
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        form input,
+        form textarea {
+            width: 100%;
+            padding: 18px 20px;
+            border: none;
+            border-radius: 4px;
+            background-color: #FFFFFF; /* High contrast white fields */
+            box-sizing: border-box;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            font-weight: bold;
+        }
+
+        ::placeholder {
+            color: rgba(187, 187, 187, 1);
+            opacity: 1;
+        }
+
+        textarea::placeholder {
+            opacity: 1;
+            letter-spacing: 0.5px;
+        }
+
+        .forminput{
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        form textarea {
+            display: flex;
+            height: 100%;
+            resize: none;
+        }
+
+        .formclass{
+            background-color: var(--scolor);
+            color: #FFFFFF;
+            padding: 60px 20px;
+            text-align: center;
+            font-family: sans-serif;
+        }
+
+        .formclass h1{
+            margin-bottom: 90px;
+            font-family: "Montserrat", serif;
+            font-weight: 700;
+            letter-spacing: -1px;
+            line-height: 100%;
+        }
+
+        form button {
+            background-color: var(--pcolor);
+            color: #FFFFFF;
+            border: none;
+            padding: 16px 40px;
+            font-weight: bold;
+            font-size: 1rem;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 15px;
+            width: 100%;
+            max-width: 240px;
+        }
+        
+        .button {
+            grid-column: 1 / -1;
+            display: flex;
+            justify-content: center;
+        }
+
+        .services{
+            margin-bottom: 150px;
+        }
+    </style>
 </head>
 <body>
     <header>
+        <h1 class="logo"><i>Golden</i></h1>
         <nav>
-            <h1>Golden</h1>
             <a href="#">HOME</a>
             <a href="#">SERVICES</a>
             <a href="#">PORTFOLIO</a>
@@ -16,39 +176,39 @@
         </nav>
     </header>
     <br>
-    <section class="Services">
-        <h1>SERVICES</h1>
-        <div>
+    <section class="services">
+        <h1 class="servicesh1">SERVICES</h1>
+        <div class="cards">
             <div>
                 <img src="images/basket.png" alt="E-Commerce">
                 <h3>E-Commerce</h3>
-                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nulla, odio.</p>
+                <p class="desc-p">Proin iaculis purus consequat sem cure digni ssim. Donec porttitora entum suscipit aenean rhoncus posuere odio in tincidunt.</p>
             </div>
             <div>
                 <img src="images/computer.png" alt="E-Commerce">
                 <h3>Responsive Web</h3>
-                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nulla, odio.</p>
+                <p class="desc-p">Proin iaculis purus consequat sem cure digni ssim. Donec porttitora entum suscipit aenean rhoncus posuere odio in tincidunt.</p>
             </div>
             <div>
                 <img src="images/security.png" alt="E-Commerce">
                 <h3>Web Security</h3>
-                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nulla, odio.</p>
+                <p class="desc-p">Proin iaculis purus consequat sem cure digni ssim. Donec porttitora entum suscipit aenean rhoncus posuere odio in tincidunt.</p>
             </div>
         </div>
     </section>
-    <section>
+    <section class="formclass">
         <h1>CONTACT US</h1>
         <section>
             <form>
-                <div>
-                    <div>
-                    <input required type="text" placeholder="Your Name">
-                    <input required type="email" placeholder="Your Email">
-                    <input required type="text" placeholder="Subject">
-                    </div>
-                    <textarea required name="message" placeholder="YOUR MESSAGE"></textarea>
+                <div class="forminput">
+                    <input required type="text" placeholder="Your Name*">
+                    <input required type="email" placeholder="Your Email*">
+                    <input required type="text" placeholder="Subject*">
                 </div>
-                <button type="submit">SEND MESSAGE</button>
+                <div>
+                    <textarea required name="message" placeholder="Your Message*"></textarea>
+                </div>
+                <div class="button"><button type="submit">SEND MESSAGE</button></div>
             </form>
         </section>
     </section>

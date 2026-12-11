@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <style>
+        button {
+            width: 150px;
+            padding: 15px;
+            border: 3px solid black;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .content-box {
+            box-sizing: content-box;
+            background-color: lightgreen;
+        }
+
+        .border-box {
+            box-sizing: border-box;
+            background-color: rebeccapurple;
+        }
+
+        .content-boxdiv {
+            width: 200px;
+            padding: 20px;
+            border: 5px solid black;
+            box-sizing: content-box;
+            background-color: lightblue;
+        }
+
+        .border-boxdiv {
+            width: 200px;
+            padding: 20px;
+            border: 5px solid black;
+            box-sizing: border-box;
+            background-color: lightcoral;
+        }
+    </style>
+</head>
+<body>
+    <button class="content-box">content-box</button>
+    <button class="border-box">border-box</button>
+    <br>
+    <br>
+    <div class="content-boxdiv">content-box</div>
+    <div class="border-boxdiv">border-box</div>
+</body>
+</html>
